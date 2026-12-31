@@ -37,9 +37,7 @@ def split_time_unit(s):
         Tuple could not be found. This happens when a number is not
         present in the start of the string.
     """
-    type_regex = re.compile(
-        r"^(-?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?)([a-z]*)$"
-    )
+    type_regex = re.compile(r"^(-?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?)([a-z]*)$")
     value, unit = type_regex.findall(s)[0]
     return float(value), unit
 

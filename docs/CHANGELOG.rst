@@ -6,6 +6,7 @@ Unreleased
 ----------
 
 * Fix lint errors (shebangs, blind exception, redundant list/dict calls)
+* Allow signed exponents on time values, e.g. ``1.25e-3ps``
 
 v0.2.1 (2026-06-02)
 ------------------------------------------
