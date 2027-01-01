@@ -8,4 +8,4 @@ Authors
 * Henrik Jäger (`github-hj <https://github.com/hejamu>`_)
 * Shreejan Dolai (`github-sd <https://github.com/spyke7>`_)
 * Damien Toquer (`github-dt <https://github.com/DamienTOQUER>`_)
-* Joel Joseph KB (`github-jjkb <https://github.com/JOEL-JOSEPH-KB>`_)
+* Joel Joseph K B (`github-jjkb <https://github.com/JOEL-JOSEPH-KB>`_)
