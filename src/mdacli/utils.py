@@ -24,7 +24,7 @@ def _exit_if_a_is_b(obj1, obj2, msg):
 def split_time_unit(s):
     """Split time and units.
 
-    Follows the regex:: https://regex101.com/r/LZAbil/2
+    The numeric part may include a signed exponent, as in 1.25e-3ps.
 
     Returns
     -------
@@ -37,9 +37,7 @@ def split_time_unit(s):
         Tuple could not be found. This happens when a number is not
         present in the start of the string.
     """
-    type_regex = re.compile(
-        r"^(\-?\d+\.?\d*|\-?\.\d+|\-?\.?\d+[eE]\-?\d+|-?\d+\.?\d*[eE]\d+)($|[a-z]*$)"
-    )
+    type_regex = re.compile(r"^(-?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?)([a-z]*)$")
     value, unit = type_regex.findall(s)[0]
     return float(value), unit
 
